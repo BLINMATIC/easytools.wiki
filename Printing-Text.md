@@ -1,4 +1,4 @@
-# # Console.print(String text);
+# Console.print(String text);
 
 ***
 Prints given string to the console.
